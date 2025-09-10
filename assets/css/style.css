@@ -1,0 +1,90 @@
+:root {
+  --text-light: #222;
+  --text-dark: #eee;
+  --accent: #b12a2a;
+}
+
+/* --- Reseteo básico --- */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* --- Body principal con overlay --- */
+body {
+  font-family: Inter, system-ui, Arial, sans-serif;
+  color: var(--text-light);
+  background: 
+    linear-gradient(rgba(255,255,255,0.35), rgba(255,255,255,0.35)),
+    url("../img/fondo.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* Tema oscuro */
+.dark {
+  color: var(--text-dark);
+  background: 
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("../img/fondo.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* --- Texto principal --- */
+#main-title {
+  font-size: 1.4rem;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
+
+/* --- Botones --- */
+.btn {
+  display: inline-block;
+  padding: .6rem 1rem;
+  border-radius: 8px;
+  border: 0;
+  cursor: pointer;
+  background: var(--accent);
+  color: #fff;
+}
+
+/* --- Tarjetas generadas --- */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 1rem;
+}
+.card {
+  background: rgba(255,255,255,0.85); /* semi-transparente */
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,.1);
+  width: 200px;
+}
+.dark .card {
+  background: rgba(27,27,27,0.85); /* semi-transparente en oscuro */
+}
+
+/* --- Secciones --- */
+p, h1, h2, h3, h4, li, a {
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.25);
+}
+
+/* --- Sección emociones --- */
+.emociones {
+  padding: 2rem;
+  text-align: center;
+}
+.estado {
+  margin: 1rem 0;
+  padding: 1rem;
+  border-radius: 8px;
+}
+.estado.triste { background: rgba(194,255,192,0.85); }
+.estado.feliz { background: rgba(255,77,77,0.85); color: #fff; }
+
+/* --- Listas y enlaces --- */
+.estado ul { list-style: none; padding: 0; }
+.estado li { margin: 0.4rem 0; }
+.estado a {
+  text-decoration: none;
+  color: var(--accent);
+  font-weight: bold;
+}
+.estado a:hover { text-decoration: underline; }

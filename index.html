@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Proyecto Web - Evaluación 1</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header id="site-header">
+    <img src="assets/img/miheader.png" alt="Imagen de cabecera" class="header-img">
+    <h1 id="main-title">Mi Proyecto Web</h1>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a class="nav-link" href="#inicio">Inicio</a></li>
+        <li><a class="nav-link" href="#emociones">Triste/Feliz</a></li>
+        <li><a class="nav-link" href="#faq">Preguntas</a></li>
+        <li><a class="nav-link" href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section class="hero" id="hero">
+      <h2 class="titulo">Bienvenido</h2>
+      <p>Este es un ejemplo para la evaluación.</p>
+      <button id="add-btn" class="btn">Añadir tarjeta</button>
+      <button id="theme-btn" class="btn">Cambiar tema</button>
+    </section>
+
+    <section id="cards-container" class="cards" aria-live="polite">
+      <!-- tarjetas generadas por JS -->
+    </section>
+
+    <section id="faq" class="faq">
+      <h3>Preguntas (ejemplo)</h3>
+      <article class="pregunta">
+        <h4 class="q" data-q="1">¿Qué hace este botón?</h4>
+        <div class="a" id="answer-1" hidden>Genera una tarjeta usando JavaScript.</div>
+      </article>
+      <article class="pregunta">
+        <h4 class="q" data-q="2">¿Cómo cambias el tema?</h4>
+        <div class="a" id="answer-2" hidden>Clic en "Cambiar tema".</div>
+      </article>
+    </section>
+
+    <section id="emociones" class="emociones">
+      <h2>Triste y Feliz</h2>
+      <p>Algunas canciones que recomiendo según mi estado de ánimo:</p>
+
+      <div class="estado triste">
+        <h3>🎵 Triste</h3>
+        <ul>
+          <li><a href="https://youtu.be/P7GUkYg1BAo?si=eoVWjeiLJ8sGT3w_" target="_blank">Canción triste 1</a></li>
+          <li><a href="https://youtu.be/8QmPCrC7uXw?si=XPiD5B7jCvwSYdFc" target="_blank">Canción triste 2</a></li>
+          <li><a href="https://youtu.be/mWKfL0W-TpM?si=s4_-CGt_cRrCBGeK" target="_blank">Canción triste 3</a></li>
+        </ul>
+      </div>
+
+      <div class="estado feliz">
+        <h3>🎶 Feliz</h3>
+        <ul>
+          <li><a href="https://youtu.be/yzB-xSRC-r8?si=wSY1OA2PWHvtYw8D" target="_blank">Canción feliz 1</a></li>
+          <li><a href="https://youtu.be/NyJmTc7HzXo?si=UenCs8LlVPnnr22R" target="_blank">Canción feliz 2</a></li>
+          <li><a href="https://youtu.be/oFc2gvyDgGg?si=1u88DUqQM2Kav6a1" target="_blank">Canción feliz 3</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contacto" class="contacto">
+      <h3>Contacto</h3>
+      <form id="contact-form">
+        <label for="name">Nombre:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Mensaje:</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit" class="btn">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Proyecto entregado para la evaluación — revisa README para detalles.</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
